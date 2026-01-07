@@ -17,7 +17,7 @@ local Libra2Bluetooth = KoboBluetooth:extend({})
 --- Libra 2 devices are supported.
 --- @return boolean True for Kobo Libra 2 devices
 function Libra2Bluetooth:isDeviceSupported()
-    return Device:isKobo() and Device.model == "Kobo_io"
+    return Device:isKobo() and (Device.model == "Kobo_io" or Device.model == "Kobo_cadmus")
 end
 
 ---

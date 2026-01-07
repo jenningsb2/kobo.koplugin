@@ -1832,7 +1832,7 @@ end
 --- For unsupported devices, returns base KoboBluetooth instance.
 --- @return self Device-specific instance
 function KoboBluetooth.create()
-    if Device:isKobo() and Device.model == "Kobo_io" then
+    if Device:isKobo() and (Device.model == "Kobo_io" or Device.model == "Kobo_cadmus") then
         local Libra2Bluetooth = require("src/lib/bluetooth/implementations/libra2_bluetooth")
 
         return Libra2Bluetooth:new()
