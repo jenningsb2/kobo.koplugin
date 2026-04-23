@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.5.0](https://github.com/OGKevin/kobo.koplugin/compare/v0.4.1...v0.5.0) (2026-04-23)
+
+
+### Features
+
+* **Virtual Library:** provide metadata to external plugins ([#201](https://github.com/OGKevin/kobo.koplugin/issues/201)) ([0b2b2de](https://github.com/OGKevin/kobo.koplugin/commit/0b2b2decbfd7f65fdf383f48494779117e910630))
+
+
+### Bug Fixes
+
+* **progress sync:** Set ReadStateSynced when updating read status ([#212](https://github.com/OGKevin/kobo.koplugin/issues/212)) ([c0f1aba](https://github.com/OGKevin/kobo.koplugin/commit/c0f1abae12e2479ef66471fbdb2ca3b104427959)), closes [#211](https://github.com/OGKevin/kobo.koplugin/issues/211)
+* **Virtual Library:** hide parent entry when lock_home_folder is enabled ([#209](https://github.com/OGKevin/kobo.koplugin/issues/209)) ([3def319](https://github.com/OGKevin/kobo.koplugin/commit/3def3195f49f556e8341ca7a2fa9ee626e6f8c26))
+
 ## [0.4.1](https://github.com/OGKevin/kobo.koplugin/compare/v0.4.0...v0.4.1) (2026-02-20)
 
 
